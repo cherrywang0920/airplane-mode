@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Airplane Mode</title>
+<meta name="description" content="MDIA 300 final portfolio and reflection by Cherry Wang, told as one flight from Vancouver to Shanghai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="day">
+
+<header class="hero">
+  <p class="eyebrow">MDIA 300 · Final Portfolio &amp; Reflection</p>
+  <h1>Airplane Mode</h1>
+  <p class="byline">Cherry Wang</p>
+  <p class="scroll-hint">Scroll to board <span aria-hidden="true">↓</span></p>
+</header>
+
+<main class="story">
+
+  <!-- ============ BOARDING ============ -->
+  <section class="phase" data-theme="day" data-phase="boarding">
+    <p class="phase-label">01 · Boarding</p>
+
+    <p>Boarding a plane, you walk through first class to get to your seat. For a few seconds you see them: the extra large seats, the people who already got on through priority boarding and are settled in before you've found a spot for your bag. Then you keep walking. Once the plane takes off, the curtain closes, and you never cross paths with them again. You're not even allowed to use their restroom.</p>
+
+    <figure class="fig fig-gate" aria-label="Departures board at the gate and a boarding pass">
+      <div class="board" id="board">
+        <div class="board-head"><span>Departures</span><span>Vancouver YVR</span></div>
+        <div class="board-row board-cols"><span>Time</span><span>Destination</span><span>Flight</span><span>Gate</span><span>Status</span></div>
+        <div class="board-row"><span data-flap>13:05</span><span data-flap>TOKYO</span><span data-flap>MD 112</span><span data-flap>D54</span><span data-flap class="st-ok">ON TIME</span></div>
+        <div class="board-row"><span data-flap>13:20</span><span data-flap>SEOUL</span><span data-flap>MD 208</span><span data-flap>D60</span><span data-flap class="st-warn">DELAYED</span></div>
+        <div class="board-row is-mine"><span data-flap>13:35</span><span data-flap>SHANGHAI</span><span data-flap>MD 300</span><span data-flap>D72</span><span data-flap class="st-board">BOARDING</span></div>
+        <div class="board-row"><span data-flap>13:50</span><span data-flap>HONG KONG</span><span data-flap>MD 417</span><span data-flap>D66</span><span data-flap class="st-ok">ON TIME</span></div>
+        <div class="board-row"><span data-flap>14:10</span><span data-flap>TAIPEI</span><span data-flap>MD 522</span><span data-flap>D58</span><span data-flap class="st-ok">ON TIME</span></div>
+      </div>
+
+      <div class="pass" id="pass">
+        <div class="pass-main">
+          <div class="pass-top"><span class="pass-air">Boarding Pass</span><span class="pass-class">Economy</span></div>
+          <div class="pass-route">
+            <div><b>YVR</b><small>Vancouver</small></div>
+            <svg viewBox="0 0 24 24" class="pass-plane" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg>
+            <div class="right"><b>PVG</b><small>Shanghai</small></div>
+          </div>
+          <div class="pass-fields">
+            <div><small>Passenger</small><span>WANG / CHERRY</span></div>
+            <div><small>Flight</small><span>MD 300</span></div>
+            <div><small>Gate</small><span>D72</span></div>
+            <div><small>Group</small><span>6</span></div>
+          </div>
+        </div>
+        <div class="pass-stub">
+          <small>Seat</small><b>47K</b>
+          <div class="barcode" id="barcode"></div>
+        </div>
+      </div>
+      <figcaption>Gate D72. Everyone in group 6 is still standing.</figcaption>
+    </figure>
+
+    <p>I've spent a lot of time on long flights, and this term I realized that a plane is where a lot of my MDIA 300 work actually happens. Two of my posts came straight out of habits I have on planes: <a class="todo" href="#">“The AirPods I Keep Getting Back”</a>, my evocative object post, and <a class="todo" href="#">“Screenshots as Signs: Kept for Later and Trusted as Proof”</a>, my response to Marty Miller's article on screenshots. A third, <a class="todo" href="#">my comment on a classmate's post about thin and rich exposure</a>, is about the same thing I see walking past first class.</p>
+
+    <p>I'm writing this portfolio as one flight, because a plane is a strange media environment. It's loud, crowded and full of sensation, and at the same time it cuts you off from the internet. You can't see what's happening online. That combination made it easier for me to see something that's harder to notice on the ground. <strong>Every medium I wrote about this term makes a cut, deciding what reaches me and what doesn't.</strong> Most of the time I don't notice the cut, because the medium works well enough that I forget it's there.</p>
+  </section>
+
+  <!-- ============ DOORS CLOSED ============ -->
+  <section class="phase" data-theme="dusk" data-phase="doors">
+    <p class="phase-label">02 · Doors closed</p>
+
+    <p>The first thing I do when I sit down is put in my AirPods. Noise cancellation turns on with a soft chime, I open a Spotify playlist I saved offline, and I kind of dissociate from everything around me.</p>
+
+    <div class="scrub" data-scrub="airplane" style="--h:260vh">
+      <div class="sticky">
+        <figure class="fig">
+          <div class="phone" id="phone1">
+            <div class="screen">
+              <div class="statusbar">
+                <span class="sb-time">13:41</span>
+                <span class="sb-right">
+                  <svg class="sb-plane" viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg>
+                  <span class="sb-bars"><i></i><i></i><i></i><i></i></span>
+                  <svg class="sb-wifi" viewBox="0 0 24 24"><path d="M12 18.5a1.75 1.75 0 1 0 0 .01zM5.6 12.4l1.6 1.6a6.8 6.8 0 0 1 9.6 0l1.6-1.6a9 9 0 0 0-12.8 0zM2.4 9.2 4 10.8a11.3 11.3 0 0 1 16 0l1.6-1.6a13.6 13.6 0 0 0-19.2 0z"/></svg>
+                  <span class="sb-batt"><i></i></span>
+                </span>
+              </div>
+
+              <div class="home">
+                <div class="apps" id="apps"></div>
+                <div class="dock"><i></i><i></i><i></i><i></i></div>
+              </div>
+
+              <div class="cc" id="cc">
+                <div class="cc-grid">
+                  <div class="cc-conn">
+                    <span class="tg tg-plane" id="tgPlane"><svg viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg></span>
+                    <span class="tg tg-cell on" id="tgCell"><svg viewBox="0 0 24 24"><path d="M4 18h3v3H4zm5-5h3v8H9zm5-5h3v13h-3zm5-5h3v18h-3z"/></svg></span>
+                    <span class="tg tg-wifi on" id="tgWifi"><svg viewBox="0 0 24 24"><path d="M12 18.5a1.75 1.75 0 1 0 0 .01zM5.6 12.4l1.6 1.6a6.8 6.8 0 0 1 9.6 0l1.6-1.6a9 9 0 0 0-12.8 0zM2.4 9.2 4 10.8a11.3 11.3 0 0 1 16 0l1.6-1.6a13.6 13.6 0 0 0-19.2 0z"/></svg></span>
+                    <span class="tg tg-bt on"><svg viewBox="0 0 24 24"><path d="M17.71 7.71 12 2h-1v7.59L6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 11 14.41V22h1l5.71-5.71-4.3-4.29zM13 5.83l1.88 1.88L13 9.59zm1.88 10.46L13 18.17v-3.76z"/></svg></span>
+                  </div>
+                  <div class="cc-media">
+                    <small>AirPods Pro</small>
+                    <div class="cc-nc" id="ccNc"><span class="nc-dot"></span>Noise Cancellation</div>
+                  </div>
+                  <div class="cc-tile"></div><div class="cc-tile"></div>
+                  <div class="cc-slider"><i style="height:60%"></i></div><div class="cc-slider"><i style="height:45%"></i></div>
+                </div>
+              </div>
+
+              <div class="music" id="music">
+                <div class="m-top"><span>‹ Library</span></div>
+                <div class="m-filter"><span class="m-chip on">Downloaded</span><span class="m-chip">Playlists</span></div>
+                <div class="m-cover"></div>
+                <div class="m-title">Downloaded playlist</div>
+                <div class="m-sub"><span class="dl">↓</span> Available offline</div>
+                <div class="m-tracks" id="tracks"></div>
+                <div class="m-now">
+                  <span class="m-now-cover"></span>
+                  <span class="m-eq"><i></i><i></i><i></i><i></i></span>
+                  <span class="m-now-out">AirPods Pro</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figcaption id="cap1">Swipe down.</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <p>A plane is hypersensational in a way nowhere else is. The engine never stops, the person next to you is closer than you'd ever sit with a stranger anywhere else, and there's nowhere to go. Putting the AirPods in doesn't change any of that. The engine is still there and so is my seatmate. What changes is my relationship to the space. In the post I described the same thing on the 33 bus to school: squeezed against the door with no room to move, but as long as my AirPods are in, the space feels like mine. They give me privacy without separating me from anyone.</p>
+
+    <p>I've had this pair for about six years, since high school. The post was mostly about why I still think of them as the same pair. One of the rubber tips wore out and I replaced the tips. This summer I lost the charging case at YVR and had to buy a new one. The two pods are the originals, but they've been close to lost many times. Find My was never much help, so getting them back meant calling taxi drivers, restaurants and hotels. It's a small Ship of Theseus problem, and my answer was that their identity comes from six years of using them and from the work of getting them back, not from the parts. Almost losing them so often made me more attached to them, not less.</p>
+
+    <p>I used Bernard Stiegler's idea of tertiary retention to explain this: memory is shaped by the technical objects that hold it, not only by what's in our heads, and media shape how we experience the present as well as how we remember the past. I also said where it didn't fit. My AirPods don't record anything. They hold no trace of the bus rides or the phone calls. The story of getting them back lives across my memory, the places I left them, the people I called, and the object itself. They aren't an archive. They just bring those memories together.</p>
+
+    <p>On a plane, the other half of the post becomes obvious. The AirPods let me decide what I hear, “while sometimes making me less aware of what I am missing.” On the ground I gave a small example: I once had them in while cooking and didn't notice the chicken was overcooked until I flipped it. On a plane, the thing I'm missing is everything. That's the point of putting them in. Noise cancellation is a cut, and it's a cut I choose and enjoy. The better it works, the less I think about the fact that a device is deciding what reaches me.</p>
+  </section>
+
+  <!-- ============ CRUISING ============ -->
+  <section class="phase" data-theme="night" data-phase="cruise">
+    <p class="phase-label">03 · Cruising altitude</p>
+
+    <p>A few hours in, the playlist has looped and there's nothing to do. No feed to scroll, no messages coming in. So I open my camera roll and start deleting screenshots. I don't do this anywhere else. I do it on planes because I literally have nothing else to do.</p>
+
+    <div class="scrub" data-scrub="album" style="--h:240vh">
+      <div class="sticky">
+        <figure class="fig">
+          <div class="phone" id="phone2">
+            <div class="screen album-screen">
+              <div class="statusbar">
+                <span class="sb-time">19:02</span>
+                <span class="sb-right"><svg class="sb-plane show" viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg><span class="sb-batt low"><i></i></span></span>
+              </div>
+              <div class="al-head">
+                <span>‹ Albums</span>
+                <b>Screenshots</b>
+                <span class="al-select" id="alSelect">Select</span>
+              </div>
+              <div class="al-grid" id="alGrid"></div>
+              <div class="al-bar" id="alBar"><span id="alCount">0 selected</span><span class="al-del">Delete</span></div>
+            </div>
+          </div>
+          <figcaption id="cap2">Screenshots · most never opened twice</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <p>That habit is where my screenshot post started. Most of my screenshots are a QR code for an event, a confirmation number, or an email I didn't want to lose. Some are accidents from pressing the buttons with my phone in my pocket. Most I never opened again after taking them. Miller calls the screenshot a “metapicture,” a picture of a picture that also shows how it was made, since the status bar and notification banners end up inside the frame. He reads screenshots as evidence that someone valued something. I argued that most of mine came from worry, not value. They're insurance. I started screenshotting every ticket after one time I couldn't find which email it was in and the connection was bad at the door.</p>
+
+    <p>In Peirce's terms, a sign needs an interpretant, someone who takes it as meaning something. An unopened screenshot is a sign that was made and never read. My nightclub QR code means nothing until I show it to the bouncer, and maybe never, if I end up using Apple Wallet. I described my camera roll as a drawer of insurance policies more than an archive.</p>
+
+    <blockquote class="pull">The medium that stores everything holds almost nothing for me, and the one that stores nothing holds six years.</blockquote>
+
+    <p>Putting the two posts on the same flight showed me something I didn't see while writing either of them. If Stiegler's tertiary retention fits anything I wrote about, it's the screenshot, because a screenshot is literally a stored record of a moment. The AirPods store nothing. But I'll call a taxi company to get my AirPods back, and I delete screenshots to pass the time on a 12-hour flight. I don't think that makes Stiegler wrong. Storing something makes it possible to remember it. But what made the AirPods matter was that I kept going back to them, every morning and every time they went missing. The screenshots only get my attention when the internet is gone and there's nothing left to look at, and even then I'm looking at them to get rid of them.</p>
+
+    <p>The second half of the screenshot post was about trust, and that's harder to think about on a plane, where nobody is sending me anything. We've learned to recognize a screenshot instantly from the interface cues, and that recognition carries a connotation: this is a direct record, with nobody's hand in between. People trust a screenshot of a message more than a description of it. But a screenshot is always selective. Someone chose which page, where to crop and which moment to freeze. A screenshot of one angry message can make a whole conversation look like a fight.</p>
+
+    <div class="scrub" data-scrub="crop" style="--h:200vh">
+      <div class="sticky">
+        <figure class="fig">
+          <div class="chat" id="chat">
+            <div class="chat-inner">
+              <div class="bub them">are we still on for dinner?</div>
+              <div class="bub me">yes!! 7 at the usual place</div>
+              <div class="bub them">ok wait I just saw what you posted</div>
+              <div class="bub them angry" id="angry">ARE YOU SERIOUS RIGHT NOW</div>
+              <div class="bub them">that's literally the best photo of me ever</div>
+              <div class="bub me">hahaha I know</div>
+              <div class="bub them">ok see you at 7 😂</div>
+            </div>
+            <div class="crop" id="crop"><i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i></div>
+            <div class="flash" id="flash"></div>
+          </div>
+          <figcaption id="cap3">The whole conversation</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <p>The index is real, since this really was on the screen, but what it's an index of depends on where someone decided to stop. Miller argues that the interface traces make the mediation visible. I agreed the traces are there, but said the convention teaches us to read them as proof, not as a reminder that a person framed the image. Just like noise cancellation, the frame works best when nobody's thinking about it.</p>
+  </section>
+
+  <!-- ============ CURTAIN ============ -->
+  <section class="phase" data-theme="night" data-phase="curtain">
+    <p class="phase-label">04 · The curtain</p>
+
+    <p>That brings me back to first class. Late in the term, I commented on sbal09's post about thin and rich exposure. Thin exposure is seeing a perspective without any exchange, like scrolling past a video. Rich exposure is back-and-forth, where your own view can be challenged. I tested it on Becca Bloom, a “RichTok” creator whose content includes a private jet video that people have argued about at length. Her audience doesn't scroll past. They stitch her videos, comment, run a snark subreddit and fact-check her family's wealth. It looks like rich exposure. But the person at the center never answers back in a way that could change the picture. I called it “one-sided rich exposure,” and described it as a crowd cross-examining a photograph.</p>
+
+    <div class="scrub" data-scrub="curtain" style="--h:220vh">
+      <div class="sticky">
+        <figure class="fig">
+          <div class="cabin" id="cabin">
+            <div class="tray">
+              <div class="flute">
+                <svg viewBox="0 0 60 200" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="champ" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7dc8a"/><stop offset="1" stop-color="#e6b94d"/></linearGradient>
+                  </defs>
+                  <path class="glass" d="M12 4 L48 4 Q50 70 36 90 Q31 97 31 104 L31 168 Q31 174 44 178 L44 182 L16 182 L16 178 Q29 174 29 168 L29 104 Q29 97 24 90 Q10 70 12 4 Z"/>
+                  <path d="M15 30 L45 30 Q46 72 35 88 Q30 95 30 98 Q30 95 25 88 Q14 72 15 30 Z" fill="url(#champ)"/>
+                </svg>
+                <span class="bub-c" style="--x:46%;--d:0s"></span>
+                <span class="bub-c" style="--x:52%;--d:.7s"></span>
+                <span class="bub-c" style="--x:49%;--d:1.4s"></span>
+                <span class="bub-c" style="--x:55%;--d:2.1s"></span>
+              </div>
+              <div class="flat-phone">
+                <div class="fp-screen">
+                  <div class="rt-sky"></div>
+                  <svg class="rt-jet" viewBox="0 0 120 40" aria-hidden="true"><path d="M4 22 Q4 16 14 16 L84 14 Q100 13 110 18 Q116 21 110 24 Q100 28 84 27 L14 26 Q4 27 4 22 Z M40 16 L60 2 L68 2 L58 15 Z M40 26 L60 38 L68 38 L58 27 Z M8 16 L4 6 L10 6 L18 16 Z"/><g fill="#1c2a44"><circle cx="70" cy="20" r="1.6"/><circle cx="76" cy="20" r="1.6"/><circle cx="82" cy="20" r="1.6"/><circle cx="88" cy="20" r="1.6"/></g></svg>
+                  <svg class="rt-bag" viewBox="0 0 60 50" aria-hidden="true"><path d="M20 14 Q20 4 30 4 Q40 4 40 14" fill="none" stroke="#7a3d16" stroke-width="3"/><rect x="6" y="14" width="48" height="34" rx="4" fill="#e07a2d"/><rect x="26" y="22" width="8" height="6" rx="1" fill="#f4d27a"/></svg>
+                  <div class="rt-side"><i></i><i></i><i></i><i class="av"></i></div>
+                  <div class="rt-cap"><b>#richtok</b><span></span><span class="short"></span></div>
+                </div>
+              </div>
+            </div>
+            <div class="curtain l" id="curL"></div>
+            <div class="curtain r" id="curR"></div>
+          </div>
+          <figcaption id="cap4">Row 2, on the way down the aisle</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <p>Walking through first class is thin exposure in the most literal way. You get a few seconds of a selected view, the big seats and the priority boarding, and then the curtain closes. On TikTok, the curtain is the 30 second clip. The platform shows wealth as objects, a Hermès haul or a jet, and those objects are what fans and skeptics end up arguing over. Anything that doesn't fit in a clip barely enters the conversation. A short debunking video is a slice too, just pointed the other way. So the audience can talk among themselves as much as they want, the same way economy can talk about first class, but nothing crosses the curtain.</p>
+
+    <p>On a plane the curtain is physical and obvious. Online it's a frame most people don't notice, which is the same thing I said about the screenshot.</p>
+  </section>
+
+  <!-- ============ DIDN'T LINE UP ============ -->
+  <section class="phase" data-theme="night" data-phase="gaps">
+    <p class="phase-label">05 · What didn't line up</p>
+
+    <p>Reading these three pieces as one flight, the cut keeps coming back, but I didn't judge it the same way each time. In the AirPods post, filtering is a comfort. In the screenshot post, cropping is where bias gets in. In the Bloom comment, the frame is a wall. At first that looks inconsistent, but I think the difference is where I'm standing.</p>
+
+    <div class="sides">
+      <div><small>Noise cancellation</small><p>I make the cut, and I live with what I miss.</p></div>
+      <div><small>A screenshot I send</small><p>I make the cut, and someone else trusts it without seeing what's outside.</p></div>
+      <div><small>The curtain</small><p>Someone else made the cut, and I'm on the side that only gets the slice.</p></div>
+    </div>
+
+    <p>The same move feels harmless or unfair depending on which side of it I'm on.</p>
+
+    <p>Another gap is in how I used theory. In each piece, the framework didn't quite fit my case. Stiegler is about technical memory, and my AirPods record nothing. Miller's examples are deliberate “a-ha” screenshots, and mine are mostly insurance or accidents. sbal09's framework had two categories, and the Bloom case needed a third. Each time, the place where the theory didn't fit was where I ended up saying something of my own. <span class="todo">[If true: say how this changed over the term. Which of the two posts came first?]</span></p>
+
+    <p>And the two posts I started with end in opposite directions. The screenshot post says screenshots should be temporary and I should delete them once they're used. The AirPods post says the object matters more the longer I keep it. I don't think that's a contradiction. Whether something is worth keeping depends on whether I actually go back to it.</p>
+  </section>
+
+  <!-- ============ DESCENT ============ -->
+  <section class="phase" data-theme="dawn" data-phase="descent">
+    <p class="phase-label">06 · Descent</p>
+
+    <p>When the plane starts to land, the AirPods come out and the cabin noise comes back all at once. Then the phone comes off airplane mode and reconnects.</p>
+
+    <div class="scrub" data-scrub="window" style="--h:220vh">
+      <div class="sticky">
+        <figure class="fig">
+          <div class="window" id="win">
+            <div class="win-in">
+              <div class="w-sky" id="wSky"></div>
+              <div class="w-ground" id="wGround">
+                <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                  <rect width="400" height="300" fill="#9fb48a"/>
+                  <g id="fields"></g>
+                  <g id="blocks"></g>
+                  <path d="M-10 210 C 80 170, 120 250, 200 200 S 330 130, 420 170" fill="none" stroke="#6f93ad" stroke-width="16"/>
+                  <path d="M-10 210 C 80 170, 120 250, 200 200 S 330 130, 420 170" fill="none" stroke="#88abc4" stroke-width="10"/>
+                </svg>
+              </div>
+              <div class="w-clouds" id="wClouds"></div>
+              <div class="w-wing"></div>
+              <div class="w-shade" id="wShade"></div>
+            </div>
+          </div>
+          <figcaption id="cap5">Shade up</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <p>That's my takeaway from MDIA 300. <strong>Every medium makes a cut: noise cancellation, a crop, a curtain, a 30 second clip.</strong> The cut is easiest to forget when the medium works well, and I usually only notice it when something takes the medium away, like a plane taking away the internet. And what I keep through a medium depends less on what it stores than on whether I keep going back to it.</p>
+
+    <p>In practice that comes down to a few small things. I'll delete screenshots once they've done their job. Before I trust a screenshot someone sends me, I'll ask what's outside the frame, and I'll add context to the ones I send. When I watch someone's life in a clip, I'll remember I'm seeing it on the way down the aisle. And I'll keep using the same AirPods until they actually stop working.</p>
+
+    <p class="landed">Landed · Shanghai PVG</p>
+  </section>
+
+  <section class="sources">
+    <h3>Sources</h3>
+    <ul>
+      <li>Miller, M. 2026. “Reflecting the seen scene: Theorizing screenshots as multistable metapictures.” <em>Convergence</em> 32(4): 1381–1400.</li>
+      <li class="todo">Stiegler, B. [cite the reading used for the evocative object post]</li>
+      <li>sbal09. 2026. “Exposure to Opposing Views on Social Media: How Thin Exposure Can Reinforce ‘Skinny’ Culture.” MDIA 300 blog. <a href="https://blogs.ubc.ca/mdia300w2026/2026/11/16/exposure-to-opposing-views-on-social-media-how-thin-exposure-reinforces-skinny-culture/">blogs.ubc.ca/mdia300w2026</a></li>
+      <li class="todo">[Becca Bloom sources from the comment]</li>
+    </ul>
+    <p class="credit">Illustrations are simplified and generic. Flight MD 300 is not a real flight.</p>
+  </section>
+</main>
+
+<!-- ============ FLIGHT TRACKER ============ -->
+<aside class="tracker" id="tracker" aria-label="Flight progress">
+  <svg id="globe" viewBox="0 0 200 200" role="img" aria-label="Globe showing the route from Vancouver to Shanghai"></svg>
+  <div class="tr-info">
+    <div class="tr-route"><b>YVR</b><span class="tr-line"><i id="trFill"></i></span><b>PVG</b></div>
+    <div class="tr-stat"><small>Time to destination</small><span id="trTime">12h 00m</span></div>
+    <div class="tr-stat"><small>Altitude</small><span id="trAlt">0 ft</span></div>
+    <div class="tr-stat tr-hide-sm"><small>Distance remaining</small><span id="trDist">--</span></div>
+  </div>
+</aside>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
