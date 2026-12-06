@@ -240,6 +240,7 @@ a.todo { text-decoration: none; }
 @keyframes rise { 0% { transform: translateY(0); opacity: 0 } 15% { opacity: .9 } 100% { transform: translateY(-62px); opacity: 0 } }
 .flat-phone { position: absolute; left: 38%; bottom: 14%; width: 150px; height: 300px; background: #0b0d12; border-radius: 24px; padding: 7px; transform: perspective(700px) rotateX(58deg) rotateZ(-14deg); transform-origin: bottom center; box-shadow: 0 30px 30px rgba(0,0,0,.35); }
 .fp-screen { position: relative; width: 100%; height: 100%; border-radius: 18px; overflow: hidden; background: #0b1020; }
+.fp-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
 .rt-sky { position: absolute; inset: 0; background: linear-gradient(#7fb2e6, #cfe2f2 55%, #e9d3b8); }
 .rt-jet { position: absolute; left: 4%; top: 22%; width: 92%; fill: #fff; filter: drop-shadow(0 4px 4px rgba(0,0,0,.2)); }
 .rt-bag { position: absolute; left: 14%; bottom: 22%; width: 38%; }

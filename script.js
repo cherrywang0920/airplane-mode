@@ -66,19 +66,6 @@
   });
   const dels = thumbs.filter(t => t.del);
 
-  /* ---------- Window clouds ---------- */
-  const wc = $('wClouds');
-  const clouds = [];
-  for (let i = 0; i < 9; i++) {
-    const c = document.createElement('div');
-    c.className = 'cloud';
-    const w = 160 + rand() * 180, side = i % 2 ? 1 : -1;
-    const x = 20 + rand() * 60, y = 10 + rand() * 80;
-    Object.assign(c.style, { width: w + 'px', height: w * .55 + 'px', left: `calc(${x}% - ${w / 2}px)`, top: `calc(${y}% - ${w * .27}px)` });
-    wc.appendChild(c);
-    clouds.push({ el: c, side, sp: .6 + rand() * .8 });
-  }
-
   /* ---------- Scrub driver ---------- */
   const scrubs = [...document.querySelectorAll('.scrub')];
   const prog = el => { const r = el.getBoundingClientRect(); return clamp(-r.top / (r.height - innerHeight)); };
@@ -129,8 +116,6 @@
     },
     window(p) {
       $('wShade').style.transform = `translateY(${-96 * ease(seg(p, 0, .2))}%)`;
-      const part = ease(seg(p, .22, .7));
-      clouds.forEach(c => { c.el.style.transform = `translateX(${c.side * part * 160 * c.sp}%)`; c.el.style.opacity = 1 - part * .9; });
       const g = ease(seg(p, .15, 1));
       $('wPhoto').style.transform = `scale(${1.06 + g * .4})`;
     }
@@ -229,6 +214,9 @@
   function request() { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }
   addEventListener('scroll', request, { passive: true });
   addEventListener('resize', request);
-  $('rec').addEventListener('loadedmetadata', request);
+  // load the recording fully so scroll-scrubbing can seek on any host
+  const rec = $('rec');
+  rec.addEventListener('loadedmetadata', request);
+  fetch(rec.getAttribute('src')).then(r => r.blob()).then(b => { rec.src = URL.createObjectURL(b); }).catch(() => {});
   request();
 })();
