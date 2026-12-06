@@ -29,14 +29,11 @@
       if (!e.isIntersecting) return;
       if (!matchMedia('(prefers-reduced-motion: reduce)').matches)
         document.querySelectorAll('[data-flap]').forEach((el, i) => flap(el, (i % 5) * 60 + Math.floor(i / 5) * 90));
-      setTimeout(() => $('pass').classList.add('in'), 500);
       boardIO.disconnect();
     });
   }, { threshold: .35 });
   boardIO.observe($('board'));
 
-  const bc = $('barcode');
-  for (let i = 0; i < 26; i++) { const b = document.createElement('i'); b.style.width = (1 + ((rand() * 3) | 0)) + 'px'; bc.appendChild(b); }
 
   /* ---------- Album thumbnails ---------- */
   function qrSVG() {
